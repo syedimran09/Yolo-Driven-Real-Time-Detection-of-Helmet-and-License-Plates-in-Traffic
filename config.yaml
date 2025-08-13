@@ -1,0 +1,7 @@
+path: C:\Yolov8_helmet  # dataset root dir
+train: /data/images/train  # train images (relative to 'path')
+val: /data/images/train  # val images (relative to 'path')
+
+nc: 4
+
+names: ["with helmet", "without helmet", "rider", "number plate"]

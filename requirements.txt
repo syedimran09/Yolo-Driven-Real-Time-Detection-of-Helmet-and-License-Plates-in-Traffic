@@ -1,0 +1,9 @@
+matplotlib
+troch
+cvzone
+hydra-core
+numpy
+opencv-python
+ultralytics
+pandas
+streamlit
